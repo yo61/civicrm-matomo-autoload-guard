@@ -51,3 +51,7 @@ This is a workaround. Remove it when either fix lands upstream:
 
 You also don't need it if Matomo runs as a standalone install rather than inside
 WordPress, because then the two never share a request.
+
+## Licence
+
+GPL-2.0-or-later, the same as WordPress. See `LICENSE`.
