@@ -7,6 +7,8 @@
  *              loadClass() on null" corrupting Matomo's archive API response.
  * Version:     2.0.0
  * Author:      YO61
+ * License:     GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  *
  * WHERE THIS GOES
  *   wp-content/mu-plugins/yo61-civicrm-matomo-autoload-guard.php
